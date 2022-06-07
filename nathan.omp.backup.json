@@ -7,7 +7,7 @@
         {
           "background": "#0077c2",
           "foreground": "#ffffff",
-          "leading_diamond": ">",
+          "leading_diamond": "╭",
           "style": "diamond",
           "template": " {{ .Name }} ",
           "type": "shell"
@@ -49,7 +49,7 @@
             "fetch_upstream_icon": true
           },
           "style": "powerline",
-          "template": " {{  .HEAD }} {{ if .Working.Changed }}{{ if .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }}|{{ end }}{{ if .Staging.Changed }}<#ef5350> \uf046 {{ .Staging.String }}</>{{ end }} ",
+          "template": " {{  .HEAD }} {{ if .Working.Changed }}{{ if .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }}|{{ end }}{{ if .Staging.Changed }}<#ef5350>\uf046{{ .Staging.String }}</>{{ end }} ",
           "type": "git"
         }
       ],
@@ -64,8 +64,8 @@
           "leading_diamond": " \ue0b6",
           "properties": {
             "fetch_package_manager": true,
-            "npm_icon": " <cc3a3a></> ",
-            "yarn_icon": " <#348cba></>"
+            "npm_icon": " <cc3a3a>\ue616</> ",
+            "yarn_icon": " <#348cba>\ue71a</>"
           },
           "style": "diamond",
           "template": "\ue718{{ if .PackageManagerIcon }}{{ .PackageManagerIcon }} {{ end }}{{ .Full }}",
@@ -92,7 +92,12 @@
         {
           "foreground": "#21c7c7",
           "style": "plain",
-          "type": "text"
+          "type": "text",
+          "properties": {
+            "prefix": "",
+            "postfix": "",
+            "text": "╰╴╴"
+          }
         },
         {
           "foreground": "#e0f8ff",
