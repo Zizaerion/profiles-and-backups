@@ -1,0 +1,8 @@
+require('modules.desktop.monitors')
+require('modules.desktop.autostart')
+require('modules.desktop.input')
+require('modules.desktop.keybindings')
+require('modules.desktop.permissions')
+require('modules.desktop.variables')
+require('modules.desktop.window-rules')
+require('modules.desktop.workspaces')
