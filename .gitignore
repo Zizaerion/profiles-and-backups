@@ -1,1 +1,2 @@
 waybar/.config/waybar/config.jsonc
+hypr/.config/hypr/modules/desktop/monitors.lua
