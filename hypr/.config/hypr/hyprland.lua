@@ -1,4 +1,4 @@
-require('modules.desktop.monitors')
+pcall(require, 'modules.desktop.monitors')
 require('modules.desktop.autostart')
 require('modules.desktop.input')
 require('modules.desktop.keybindings')
