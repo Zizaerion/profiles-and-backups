@@ -1,5 +1,5 @@
 -- Enable all LSP's
-vim.lsp.enable({'lua_ls', 'pyright', 'clangd', 'jsonls', 'html', 'vimls'})
+vim.lsp.enable({'lua_ls', 'pyright', 'clangd', 'jsonls', 'html', 'vimls', 'nixd'})
 
 
 -- Neovim Lspattach function to apply to all LSP's
@@ -49,3 +49,15 @@ vim.lsp.config("lua_ls", {
 
 })
 
+vim.lsp.config("nixd", {
+    settings = {
+	nixd = {
+	    nixpkgs = {
+		expr = "import <nixpkgs> { }",
+	    },
+	    formatting = {
+		command = { "nixfmt" },
+	    },
+	},
+    },
+})
