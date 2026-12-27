@@ -32,7 +32,7 @@ hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
 hl.bind(mainSpace, hl.dsp.exec_cmd(launcher))
 hl.bind(mainShift .. " + SPACE", hl.dsp.exec_cmd(calc))
 hl.bind(mainMod .. " + b", hl.dsp.exec_cmd(browser))
-hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("loginctl lock-session"))
+hl.bind(mainShift .. " + L", hl.dsp.exec_cmd("loginctl lock-session"))
 hl.bind(mainMod .. " + K", hl.dsp.exec_cmd(swayncClient))
 hl.bind(mainMod .. " + escape", hl.dsp.exec_cmd(nwgBar))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
@@ -45,8 +45,8 @@ hl.bind(mainAlt .. " + left", hl.dsp.group.move_window({ forward = false }))
 hl.bind(mainAlt .. " + right", hl.dsp.group.move_window({ forward = true }))
 
 -- Move focus with mainMod + arrow keys
-hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
-hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "right" }))
+hl.bind(mainMod .. " + H",  hl.dsp.focus({ direction = "left" }))
+hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + up",    hl.dsp.focus({ direction = "up" }))
 hl.bind(mainMod .. " + down",  hl.dsp.focus({ direction = "down" }))
 
