@@ -186,6 +186,6 @@ for i = 1, 6 do
     if i % 2 ~= 0 then
 	hl.workspace_rule({ workspace = tostring(i), monitor = "DP-1" })
     else
-	hl.workspace_rule({ workspace = tostring(i), monitor = "DP-2" })
+	hl.workspace_rule({ workspace = tostring(i), monitor = "HDMI-A-1" })
     end
 end
